@@ -1,0 +1,12 @@
+# Rust build outputs
+/target
+
+# Libraries don't commit Cargo.lock (binaries do)
+/Cargo.lock
+
+# Editor/OS cruft
+*.swp
+*.swo
+*.bak
+*.rs.bk
+.DS_Store

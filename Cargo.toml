@@ -1,0 +1,14 @@
+[package]
+name = "zipedu"
+version = "0.1.0"
+edition = "2021"
+description = "An educational ZIP archive reader/writer — no compression, no ZIP64, no encryption, just the format itself."
+license = "MIT"
+
+[dependencies]
+# Intentionally none — the point is to show the format from scratch.
+
+[[example]]
+name = "demo"
+path = "examples/demo.rs"
+
